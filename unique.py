@@ -5,4 +5,4 @@ def dedupe(items):
 
 def count_unique(items):
     """How many different items there are."""
-    return len(set(items))
+    return len({*items})
